@@ -19,9 +19,9 @@ O conversie matematică simplă care shiftează domeniul:
 
 | PostgreSQL (i32) | Rust (u32) |
 |------------------|------------|
-| -2.147.483.648   | 0 |
-| 0 | 2.147.483.648 |
-| 2.147.483.647 | 4.294.967.295 |
+| -2.147.483.648   | 0          |
+| 0                | 2.147.483.648 |
+| 2.147.483.647    | 4.294.967.295 |
 
 **Zero overhead la runtime:** o singură instrucțiune de adunare/scădere.
 
@@ -146,4 +146,13 @@ Creat cu 🦀 de Iuri, cu asistență de la DeepSeek AI (pair programming, 2026)
 
 Această bibliotecă a fost scrisă în timpul unei sesiuni live de programare,
 ca răspuns la nevoia de a stoca 4 miliarde de ID-uri în PostgreSQL
-fără a risipi 4 bytes per rând cu BIGINT.
+fără a risipa 4 bytes per rând cu BIGINT.
+
+📚 Documentație
+Docs.rs
+
+Crates.io
+
+Repository
+
+Construit cu ❤️ și Rust 🦀
