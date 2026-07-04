@@ -1,0 +1,11 @@
+[package]
+name = "u32-i32-converter"
+version = "0.1.0"
+edition = "2024"
+description = "Conversii zero-cost u32 ↔ i32 pentru PostgreSQL. Stochează 4 miliarde de valori în 4 bytes."
+
+[dependencies]
+# Fără dependențe! Doar biblioteca standard Rust.
+
+[dev-dependencies]
+# Doar pentru teste
